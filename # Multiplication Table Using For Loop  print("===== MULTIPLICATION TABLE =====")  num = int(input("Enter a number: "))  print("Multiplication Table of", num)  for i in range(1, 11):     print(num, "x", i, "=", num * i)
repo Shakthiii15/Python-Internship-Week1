@@ -1,0 +1,42 @@
+# Student Marks Analysis Using Lists
+
+print("===== STUDENT MARKS ANALYSIS =====")
+
+names = []
+marks = []
+
+# Get details of 10 students
+for i in range(10):
+
+    name = input("Enter student name: ")
+    mark = float(input("Enter student marks: "))
+
+    names.append(name)
+    marks.append(mark)
+
+# Calculate topper and lowest scorer
+top_index = marks.index(max(marks))
+low_index = marks.index(min(marks))
+
+# Calculate average
+average = sum(marks) / len(marks)
+
+# Count students above average
+count = 0
+
+for mark in marks:
+    if mark > average:
+        count += 1
+
+# Display results
+print("\n===== CLASS RESULT =====")
+
+print("Topper:", names[top_index])
+print("Highest Marks:", marks[top_index])
+
+print("Lowest Scorer:", names[low_index])
+print("Lowest Marks:", marks[low_index])
+
+print("Class Average:", average)
+
+print("Students Above Average:", count)
